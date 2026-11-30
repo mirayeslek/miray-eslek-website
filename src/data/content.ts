@@ -864,6 +864,18 @@ const pastEvents = [
         "Seans: 18 Kasım 2026, saat 11:00. Bedenin taşıdığı hikâyeler, sesin görünmeyen katmanları ve temasın dönüştürücü gücüyle kurulan performatif bir alan.",
       external: "https://tiyatrolar.com.tr/tiyatro/camur",
     },
+    {
+      date: "2026",
+      month: "Kasım",
+      title: "Miray Eslek ile Soundpainting Atölyesi",
+      venue: "MSGSÜ Müzik Kulübü",
+      role: "Atölye yürütücüsü",
+      category: "atolye" as const,
+      image: "/images/msgsu-soundpainting-2.jpg",
+      description:
+        "Seans: 12 Kasım 2026. MSGSÜ Müzik Kulübü iş birliğiyle. 20 katılımcıyla işaretler aracılığıyla anlık müzikal üretim ve kolektif doğaçlama üzerine çalışıldı.",
+      external: "https://www.instagram.com/muzikulubumsgsu/",
+    },
     camurEvent,
     {
       date: "2026",
