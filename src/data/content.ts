@@ -184,7 +184,7 @@ export const gundemItems: GundemItem[] = [
   },
   {
     label: "Haber",
-    title: "Noctanima afişi",
+    title: "Noctanima",
     detail: "Her yerden dinleyin · sanatçıları takip edin",
     href: "/#noctanima-afis",
   },
