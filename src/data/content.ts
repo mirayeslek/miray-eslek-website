@@ -104,6 +104,10 @@ export const gundemFeature = {
       label: "Apple Music",
       href: "https://music.apple.com/tr/album/noctanima/6825825296?l=tr",
     },
+    {
+      label: "Deezer",
+      href: "https://www.deezer.com/album/1128058891",
+    },
   ],
   credits: [
     { label: "Sanatçılar", value: "Miray Eslek & İrem Ece Gülensoy" },
@@ -114,6 +118,31 @@ export const gundemFeature = {
       href: "https://www.instagram.com/noctanimaofficial/",
     },
   ] satisfies GundemCredit[],
+};
+
+export const noctanimaListen = {
+  title: "Noctanima",
+  artists: "Miray Eslek ve İrem Ece Gülensoy",
+  cover: "/images/noctanima-kapak.jpg",
+  coverAlt: "Noctanima albüm kapağı",
+  links: [
+    {
+      label: "Spotify",
+      href: "https://open.spotify.com/album/2kj3Use5dLOUDHADK4Syce",
+    },
+    {
+      label: "YouTube",
+      href: "https://www.youtube.com/playlist?list=OLAK5uy_mBdl1NC_j4lQSHRppupRiJVBWEsAUYLQk",
+    },
+    {
+      label: "Apple Music",
+      href: "https://music.apple.com/tr/album/noctanima/6825825296",
+    },
+    {
+      label: "Deezer",
+      href: "https://www.deezer.com/album/1128058891",
+    },
+  ],
 };
 
 export const noctanimaChartNews = {
