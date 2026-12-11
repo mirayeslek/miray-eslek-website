@@ -830,10 +830,10 @@ export const noctanimaConcerts = [
     weekday: "Pazar",
     time: "20:30",
     title: "Noctanima",
-    venue: "İstos Sahne · Büyük Zarifi Apartmanı, Beyoğlu",
+    venue: "İstos Sahne, Zarifi",
     role: "Miray Eslek & İrem Ece Gülensoy",
     image: "/images/noctanima-konser-10-ocak.jpg",
-    imageAlt: "Noctanima konser afişi, 10 Ocak 2027, Büyük Zarifi Apartmanı",
+    imageAlt: "Noctanima konser afişi, 10 Ocak 2027, İstos Sahne, Zarifi",
     links: [
       {
         label: "Bilet al",
