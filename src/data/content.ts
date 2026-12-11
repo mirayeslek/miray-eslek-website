@@ -823,7 +823,66 @@ const camurEvent = {
   external: "https://tiyatrolar.com.tr/tiyatro/camur",
 };
 
+export const noctanimaConcerts = [
+  {
+    date: "2027",
+    month: "10 Ocak",
+    weekday: "Pazar",
+    time: "20:30",
+    title: "Noctanima",
+    venue: "İstos Sahne · Büyük Zarifi Apartmanı, Beyoğlu",
+    role: "Miray Eslek & İrem Ece Gülensoy",
+    image: "/images/noctanima-konser-10-ocak.jpg",
+    imageAlt: "Noctanima konser afişi, 10 Ocak 2027, Büyük Zarifi Apartmanı",
+    links: [
+      {
+        label: "Bilet al",
+        href: "https://biletinial.com/tr-tr/muzik/noctanima",
+      },
+      {
+        label: "İstos Sahne",
+        href: "https://istossahne.com/etkinlik/2027-01-10/noctanima",
+      },
+    ],
+  },
+  {
+    date: "2027",
+    month: "24 Ocak",
+    weekday: "Pazar",
+    time: "20:30",
+    title: "Noctanima",
+    venue: "Koma Sahnesi · Kadıköy",
+    role: "Miray Eslek & İrem Ece Gülensoy",
+    image: "/images/noctanima-konser-24-ocak.jpg",
+    imageAlt: "Noctanima konser afişi, 24 Ocak 2027, Koma Sahnesi",
+    links: [
+      {
+        label: "Koma Sahnesi",
+        href: "https://komasahnesi.com/etkinlik/noctanima-2027-01-24-55c8ef",
+      },
+      {
+        label: "Tiyatrolar",
+        href: "https://tiyatrolar.com.tr/tiyatro/noctanima",
+      },
+    ],
+  },
+];
+
 const upcomingEvents = [
+  ...noctanimaConcerts.map(
+    (concert) =>
+      ({
+        date: concert.date,
+        month: concert.month,
+        title: concert.title,
+        venue: concert.venue,
+        role: concert.role,
+        category: "konser",
+        image: concert.image,
+        description: `${concert.weekday}, saat ${concert.time}. 60 dakikalık anlatımlı konser.`,
+        links: concert.links,
+      }) satisfies EventItem,
+  ),
   {
     date: "2026",
     month: "5 Aralık",

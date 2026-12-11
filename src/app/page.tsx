@@ -11,6 +11,7 @@ import {
   NoctanimaNews,
   NoctanimaPosterNews,
 } from "@/components/NoctanimaNews";
+import { NoctanimaConcerts } from "@/components/NoctanimaConcerts";
 import { SoundpaintingHomeNews } from "@/components/SoundpaintingNews";
 import { SocialIcons } from "@/components/SocialIcons";
 
@@ -77,6 +78,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <NoctanimaConcerts />
 
       <section className="relative border-t border-border px-6 py-24 md:py-28">
         <div className="mx-auto max-w-6xl">
